@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tilintou">
+  <!-- Símbolo Tilintou: a moeda que acabou de cair, com o "tilin" saindo dela. -->
+  <rect width="64" height="64" rx="18" fill="#14215A"/>
+  <circle cx="27" cy="38" r="14" fill="#FFB800"/>
+  <circle cx="27" cy="38" r="8.5" fill="none" stroke="#14215A" stroke-width="3"/>
+  <path d="M36.2 20.8A19.5 19.5 0 0 1 45.5 32.0" fill="none" stroke="#FFD66B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M39.9 13.7A27.5 27.5 0 0 1 53.2 29.5" fill="none" stroke="#FFD66B" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+</svg>
